@@ -31,7 +31,27 @@ main{
 section{
     background-color: rgb(72, 95, 94);
     margin: 25px;
-    height: 750px;
+    padding: 50px;
+    display: flex;    
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.viaje{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    padding: 10px;
+    border-radius: 100px;
+    width: 350px;
+}
+.foto_viaje{
+    width: 200px;
+}
+h3{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 20px;
 }
 footer{
     margin-top: 30px;
