@@ -2,7 +2,7 @@ body{
     background-color: #fcdf67;
 }
 header{
-    background-image: url("img/fondo_recortado.jpg");
+    background-image: url("./fondo_recortado.jpg");
     height: 1000px
 }
 .logo{
