@@ -12,7 +12,7 @@
     $id= trim($_POST["id"] ?? '');
     $descripcion= trim($_POST["descripcion"] ?? '');
     
-    if ((!$titulo=='') && (!$inicio=='') && (!$final=='') && (!$precio=='') && (!$id=='') && (!$descripcion=='')){
+    if (!empty($titulo) && !empty($inicio) && !empty($final) && !empty($precio) && !empty($id) && !empty($descripcion)) {
         
         //creo la sesion una vez confirmados los datos
         session_start();
