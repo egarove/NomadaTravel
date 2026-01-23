@@ -11,18 +11,13 @@
     $precio= trim($_POST["precio"] ?? '');
     $id= trim($_POST["id"] ?? '');
     $descripcion= trim($_POST["descripcion"] ?? '');
+    $destacado= trim($_POST["destacado"] ?? 0);
+    $categoria= trim($_POST["categoria"] ?? '');
+    $plazas= trim($_POST["plazas"] ?? 0);
     
-    if (!empty($titulo) && !empty($inicio) && !empty($final) && !empty($precio) && !empty($id) && !empty($descripcion)) {
-        
-        //creo la sesion una vez confirmados los datos
-        session_start();
-        
-        $_SESSION["titulo"] = $titulo;
-        $_SESSION["inicio"] = $inicio;
-        $_SESSION["final"] = $final;
-        $_SESSION["precio"] = $precio;
-        $_SESSION["id"] = $id;
-        $_SESSION["descripcion"] = $descripcion;
+    if (!empty($titulo) && !empty($inicio) && !empty($final) && !empty($precio) && !empty($id) && !empty($descripcion) 
+        && (($destacado==1) || ($destacado==0)) && !empty($categoria) && (($plazas>=0))
+            ) {
         
         //acceso a la base de datos
         $servername = "localhost";
@@ -33,7 +28,15 @@
         try {
           $conn = new PDO("mysql:host=$servername;dbname=$dbname", $username, $password);
           $conn->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION); //para manejar excepciones
-          $sql = "UPDATE viajes SET titulo='".$titulo."', fecha_inicio='".$inicio."', fecha_fin='".$final."', descripcion='".$descripcion."' WHERE id_viaje=".$id.";"; //separar con comas
+          $sql = "UPDATE viajes SET "
+                  . "titulo='".$titulo."', "
+                  . "fecha_inicio='".$inicio."', "
+                  . "precio='".$precio."', "
+                  . "tipo='".$categoria."', "
+                  . "fecha_fin='".$final."', "
+                  . "destacado='".$destacado."', "
+                  . "plazas='".$plazas."', "
+                  . "descripcion='".$descripcion."' WHERE id_viaje=".$id.";"; //separar con comas
           
           $conn->exec($sql);
           
