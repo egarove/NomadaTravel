@@ -24,8 +24,17 @@ try {
         color: rgb(0, 0, 0);
         padding: 15px 32px;
         text-align: center;
-        font-size: 16px;"
+        font-size: 16px;
+        width: 200px;"
         >Modificar</a>';
+        
+        echo'<a href="../clases/procesar_eliminar.php?id='.$row['id_viaje'].'" style="background-color: #eb4034;
+        color: rgb(0, 0, 0);
+        padding: 15px 32px;
+        text-align: center;
+        font-size: 16px;
+        width: 200px;"
+        >Eliminar</a>';
        
     echo '</div>';
   }

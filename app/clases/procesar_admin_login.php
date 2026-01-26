@@ -30,10 +30,11 @@
                 if ($row['contraseña'] == $user_password){
                     
                     echo'<div style="display:flex;'
-                    . 'flex-direction: row; gap: 35px;'
+                    . 'flex-direction: column; gap: 20px;'
                     . 'justify-content: center;'
                     . 'align-items: center;'
                     . 'margin: 45px;'
+                    . 'padding: 50px;'
                     . 'background-color: #d4a857;">';
                     
                     echo"<h2>Inicio de sesión exitoso!</h2>";
