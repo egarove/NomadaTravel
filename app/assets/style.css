@@ -88,7 +88,7 @@ footer{
     margin-top: 30px;
     background-color: #77ceed;
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
 }
