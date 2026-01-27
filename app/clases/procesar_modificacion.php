@@ -3,6 +3,7 @@
 
     include "../vistas/header.html";
     include "../vistas/menu.html";
+    include "../vistas/menu_admin.html";
 
     //compruebo que se hayan introducido los datos
     $titulo= trim($_POST["titulo"] ?? '');
