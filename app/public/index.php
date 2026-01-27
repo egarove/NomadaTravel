@@ -16,8 +16,10 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Project/PHP/PHPProject.php to edi
     <?php include '../vistas/menu.html';?>
         
     <main>
-        <div class="descripcion">
-            <h2>Bienvenidos a Nómada Travel, tu agencia de viajes dedicada a convertir 
+        <div style="display: flex; flex-direction: column;">
+            <h2 style="font-size: 35px;">Sobre nosotros</h2>
+            <div style="padding: 15px; background-color: white;">
+            <h2 style="color: #77ceed; font-family: 'Segoe UI';">Bienvenidos a Nómada Travel, tu agencia de viajes dedicada a convertir 
             cada aventura en una experiencia inolvidable. Nos apasiona explorar el 
             mundo y queremos que tú también descubras destinos únicos, llenos de 
             cultura, naturaleza y emociones. Nuestro equipo se encarga de planificar 
@@ -27,12 +29,14 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Project/PHP/PHPProject.php to edi
             cuente. Déjate llevar, nosotros nos ocupamos del resto. Tu próxima aventura 
             comienza aquí.
             </h2>
+            </div>
         </div>
+        
         <img class="ft_descripcion" src="../assets/ft_descripcion.png"> 
         
     </main>
     <section>
-        <?php include '../vistas/listarViajes.php';?>
+        <?php include '../vistas/listarViajesDestacados.php';?>
     </section>    
     <?php include '../vistas/footer.html';?>
     <?php  $conn = null; ?>

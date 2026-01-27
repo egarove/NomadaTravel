@@ -9,7 +9,7 @@ header{
     height: 350px;
 }
 .menu{
-    background-color: rgb(177, 52, 36);
+    background-color: white;
     border-radius: 25px;
     margin-top: 40px;
     padding: 10px;
@@ -19,10 +19,11 @@ header{
     justify-content: space-evenly;
     margin-left: 300px;
     margin-right: 300px;
+    box-shadow: 2px 2px;
 }
 a{
     font-family: Verdana, Geneva, Tahoma, sans-serif;
-    color: rgb(255, 255, 255);
+    color: #77ceed;
     font-size: 35px;
     text-decoration: none;
     font-weight: lighter;
@@ -37,7 +38,7 @@ main{
     color: #ffffff;
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
     padding: 20px;
-    background-color: rgb(177, 52, 36);
+    background-color: #77ceed;
     display: flex;
     flex-direction: row;
     padding: 55px;
@@ -48,8 +49,8 @@ h2{
     font-size: 25px;
 }
 section{
-    background-color: rgb(177, 52, 36);
-    margin: 25px;
+    background-color: #77ceed;
+    margin: 5px;
     padding: 50px;
     display: flex;    
     flex-wrap: wrap;
@@ -64,6 +65,7 @@ section{
     background-color: white;
     padding: 10px;
     width: 300px;
+    box-shadow: 2px 2px;
 }
 .foto_viaje{
     width: 250px;
@@ -73,6 +75,8 @@ h3{
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     font-size: 20px;
     font-weight: bold;
+    margin: 15px;
+    padding: 5px;
 }
 .duracion{
     font-weight: lighter;
@@ -82,7 +86,7 @@ h3{
 }
 footer{
     margin-top: 30px;
-    background-color: rgb(177, 52, 36);
+    background-color: #77ceed;
     display: flex;
     flex-direction: row;
     justify-content: center;

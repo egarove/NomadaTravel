@@ -11,31 +11,32 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Project/PHP/PHPProject.php to edi
     <link rel="stylesheet" href="../assets/style.css">
     </head>
     <body>
+        
+        <div style="display: flex; justify-content: center; align-items: center;">
        
-    <div style="display: flex;
-    flex-direction: row;
-    justify-content: center;
-    align-items: center;
-    background-color: #d4a857;
-    padding: 50px;
-    margin-top: 20px;
-    margin-bottom: 20px;
-    margin-left: 80px;
-    margin-right: 80px">
-        
-        <form action="../clases/procesar_admin_login.php" method="POST" 
-               style="display: flex; flex-direction: column; gap: 15px;">
-               
-            <h3>Usuario:</h3>
-            <input type="text" name="user">
-            <h3>Contraseña</h3>
-            <input type="password" name="password">
-            <br>
-            <input type="submit" value="Iniciar Sesion" style="font-size: 20px; color: black; background-color: #47ff3d">
-        </form>
-        
-    </div>    
-        
+            <div style="display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            background-color: #77ceed;
+            padding: 50px;
+            margin-top: 20px;
+            margin-bottom: 20px;
+            width: 350px;">
+
+                <form action="../clases/procesar_admin_login.php" method="POST" 
+                       style="display: flex; flex-direction: column; gap: 15px;">
+
+                    <h3>Usuario:</h3>
+                    <input type="text" name="user">
+                    <h3>Contraseña</h3>
+                    <input type="password" name="password">
+                    <br>
+                    <input type="submit" value="Iniciar Sesion" style="font-size: 20px; color: black; background-color: #47ff3d">
+                </form>
+
+            </div>    
+        </div>
     </body>
 </html>
 

@@ -6,7 +6,11 @@
     include "../vistas/menu_admin.html";
 
     //compruebo que se hayan introducido los datos
-    $imagen= trim($_POST["imagen"] ?? '');
+    $imagen = $_FILES['imagen']['name'];
+    $target_file = '../assets/ft_viajes/'.$imagen;
+    move_uploaded_file($_FILES['imagen']['tmp_name'],$target_file);
+    
+    
     $titulo= trim($_POST["titulo"] ?? '');
     $inicio= trim($_POST["inicio"] ?? '');
     $final= trim($_POST["final"] ?? '');
@@ -31,7 +35,7 @@
           $conn->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION); //para manejar excepciones
           
           $sql = "INSERT INTO viajes (imagen, titulo, fecha_inicio, fecha_fin, precio, descripcion, destacado, tipo, plazas)
-        VALUES ('$imagen', '$titulo', '$inicio', '$final', $precio,
+        VALUES ('$target_file', '$titulo', '$inicio', '$final', $precio,
                 '$descripcion', $destacado, '$categoria', $plazas)";
           
           $conn->exec($sql);
