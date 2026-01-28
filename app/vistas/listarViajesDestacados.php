@@ -25,6 +25,13 @@ try {
         echo '<h3 class="duracion">Inicio: ' . $row['fecha_inicio'] . '</h3>';
         echo '<h3 class="duracion">Fin: ' . $row['fecha_fin'] . '</h3>';
         echo '<h3 class="precio">Precio: ' . $row['precio'] . '€</h3>';
+        echo'<a href="../vistas/info_viaje.php?id='.$row['id_viaje'].'" style="background-color: #77ceed;
+        color: rgb(0, 0, 0);
+        padding: 15px 32px;
+        text-align: center;
+        font-size: 16px;
+        width: 200px;"
+        >Info</a>';
     echo '</div>';
   }
   
