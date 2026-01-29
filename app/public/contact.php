@@ -13,6 +13,15 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Project/PHP/PHPProject.php to edi
     <body>
     <?php include '../vistas/header.html';?>
     <?php include '../vistas/menu.html';?>
+        <?php  //solo muestro el menu de admin si es
+            session_start();
+            if (!isset($_SESSION["sesion_actual"])){}
+            if(isset($_SESSION["sesion_actual"])){
+                if ($_SESSION["sesion_actual"] == 'admin'){
+                    include '../vistas/menu_admin.html';
+                }
+            }            
+        ?>
     
         <div class="contact_container">
             <h2>

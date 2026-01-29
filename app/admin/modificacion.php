@@ -10,15 +10,31 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Project/PHP/PHPProject.php to edi
     <title>Nomada Travel Contact</title>
     <link rel="stylesheet" href="../assets/style.css">
     </head>
-    <body>
+    <body>    
     <?php include '../vistas/header.html';?>
     <?php include '../vistas/menu.html';?>
-    <?php include '../vistas/menu_admin.html';?>
-        
-        <section>
-            <?php include '../vistas/modificarViajes.php';?>
-        </section>
-    
+    <?php if(isset($_SESSION["sesion_actual"])){
+                if ($_SESSION["sesion_actual"] == 'admin'){
+                    include '../vistas/menu_admin.html';
+                    echo'<section>';
+                    include '../vistas/modificarViajes.php';
+                    echo'</section>';
+                }
+          }
+          if(!isset($_SESSION["sesion_actual"]) || ($_SESSION["sesion_actual"] == '')){
+              echo' <div style="display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                background-color: #d4a857;
+                padding: 50px;
+                margin-top: 20px;
+                margin-bottom: 20px;
+                ">';
+              echo'<h3 style="font-size: 25px;">Acceso denegado</h3>';
+              echo'</div>';
+          }
+          ?>    
        
     <?php include '../vistas/footer.html';?>
     </body>

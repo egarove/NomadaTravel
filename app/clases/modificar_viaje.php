@@ -50,11 +50,11 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Project/PHP/PHPProject.php to edi
                   echo '<form action="../clases/procesar_modificacion.php" method="POST">';  
                   echo '<div class="viaje">'; 
                       echo '<img src="'. $row['imagen'] .'" class="foto_viaje">';
-                      echo '<h3>ID</h3><input type="text" name="id" value="'.$id.'">';
-                      echo '<h3>Titulo</h3><input type="text" name="titulo" value="'.$row['titulo'].'">';
+                      echo '<h3>ID</h3><input type="text" name="id" value="'.$id.'" required>';
+                      echo '<h3>Titulo</h3><input type="text" name="titulo" value="'.$row['titulo'].'" required>';
                       echo '<h3>Descripcion</h3><textarea name="descripcion" rows="20" cols="30">'.$row['descripcion'].'"</textarea>';
-                      echo '<h3>Inicio</h3><input type="text" name="inicio" value="'.$row['fecha_inicio'].'">';
-                      echo '<h3>Final</h3><input type="text" name="final" value="'.$row['fecha_fin'].'">';
+                      echo '<h3>Inicio</h3><input type="text" name="inicio" value="'.$row['fecha_inicio'].'" required>';
+                      echo '<h3>Final</h3><input type="text" name="final" value="'.$row['fecha_fin'].'" required>';
                       echo '<h3>Precio</h3><input type="text" name="precio" value="'.$row['precio'].'">';
                       if($row['destacado']==1){
                             echo'<h3>Destacado</h3><select name="destacado">';

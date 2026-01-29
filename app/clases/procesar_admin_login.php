@@ -27,7 +27,7 @@
             $result = $stmt->setFetchMode(PDO::FETCH_ASSOC);
             while ($row = $stmt->fetch()) { 
                 
-                if ($row['contraseña'] == $user_password){
+                if ($row['contraseña'] == $user_password){ //si las credenciales son correctas
                     
                     echo'<div style="display:flex;'
                     . 'flex-direction: column; gap: 20px;'
@@ -36,6 +36,11 @@
                     . 'margin: 45px;'
                     . 'padding: 50px;'
                     . 'background-color: #d4a857;">';
+                    
+                    //creo la sesion
+                    session_start();
+                    $_SESSION["sesion_actual"] = "admin";                    
+                    
                     
                     echo"<h2>Inicio de sesión exitoso!</h2>";
                     include "../vistas/menu_admin.html";
