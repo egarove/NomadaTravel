@@ -23,6 +23,8 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Project/PHP/PHPProject.php to edi
                 }
             }            
         ?>
+        
+        <?php include"../vistas/menu_categorias.html"; ?>
     
     <section>
         <?php include '../vistas/listarAllViajes.php';?>

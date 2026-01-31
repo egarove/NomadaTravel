@@ -25,7 +25,7 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Project/PHP/PHPProject.php to edi
     
         <div class="contact_container">
             <h2>
-                pagina realizada por: egarvel010@g.educaand.es
+                pagina realizada por: egarvel1010@g.educaand.es
             </h2>               
         </div>
        

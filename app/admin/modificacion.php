@@ -13,6 +13,7 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Project/PHP/PHPProject.php to edi
     <body>    
     <?php include '../vistas/header.html';?>
     <?php include '../vistas/menu.html';?>
+    <?php session_start(); ?>
     <?php if(isset($_SESSION["sesion_actual"])){
                 if ($_SESSION["sesion_actual"] == 'admin'){
                     include '../vistas/menu_admin.html';
