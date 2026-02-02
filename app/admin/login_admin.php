@@ -17,30 +17,31 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Project/PHP/PHPProject.php to edi
             if (!isset($_SESSION["sesion_actual"]) || ($_SESSION["sesion_actual"] == '')){
                 ?>
                 
-                <div style="display: flex; justify-content: center; align-items: center;">
-       
-                    <div style="display: flex;
-                    flex-direction: row;
-                    justify-content: center;
-                    align-items: center;
-                    background-color: #77ceed;
-                    padding: 50px;
-                    margin-top: 20px;
-                    margin-bottom: 20px;
-                    width: 350px;">
+                <div style="display:flex; justify-content:center; align-items:center; min-height:60vh;">
 
-                        <form action="../clases/procesar_admin_login.php" method="POST" 
-                               style="display: flex; flex-direction: column; gap: 15px;">
+                    <form action="../clases/procesar_admin_login.php" method="POST"
+                          style="background:#f5faff; padding:30px; width:300px;
+                                 border-radius:10px;
+                                 display:flex; flex-direction:column; gap:10px;
+                                 font-family:Arial, sans-serif;">
 
-                            <h3>Usuario:</h3>
-                            <input type="text" name="user" required>
-                            <h3>Contraseña</h3>
-                            <input type="password" name="password" required>
-                            <br>
-                            <input type="submit" value="Iniciar Sesion" style="font-size: 20px; color: black; background-color: #47ff3d">
-                        </form>
+                        <h3 style="text-align:center; margin-bottom:10px;">Iniciar sesión</h3>
 
-                    </div>    
+                        <label style="font-size:14px;">Usuario</label>
+                        <input type="text" name="user" required
+                               style="padding:8px; border-radius:6px; border:1px solid #ccc;">
+
+                        <label style="font-size:14px;">Contraseña</label>
+                        <input type="password" name="password" required
+                               style="padding:8px; border-radius:6px; border:1px solid #ccc;">
+
+                        <input type="submit" value="Entrar"
+                               style="margin-top:10px; padding:10px;
+                                      background:#77ceed; border:none;
+                                      border-radius:6px; font-size:16px;
+                                      cursor:pointer;">
+                    </form>
+
                 </div>
         
                 <?php
