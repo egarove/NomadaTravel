@@ -15,6 +15,10 @@
 ## Capturas de pantalla
 
 
-
-
+![Captura de pantalla 2026-02-07 125007](https://github.com/user-attachments/assets/513ff58a-ea05-4323-9f86-aa541af7e945)
+![Captura de pantalla 2026-02-07 125103](https://github.com/user-attachments/assets/0aaea2f5-6225-4e27-afa1-986e17ac3e62)
+![Captura de pantalla 2026-02-07 125152](https://github.com/user-attachments/assets/de18efb1-b0ac-464b-af1e-76e6b2251f1e)
+![Captura de pantalla 2026-02-07 125218](https://github.com/user-attachments/assets/14dfb290-c838-404c-9b3f-2bef74439c0b)
+![Captura de pantalla 2026-02-07 125246](https://github.com/user-attachments/assets/0654f042-14f5-44b6-9d51-7ac09a8c574c)
+![Captura de pantalla 2026-02-07 125408](https://github.com/user-attachments/assets/c489cb72-d8e2-491b-b6a8-4480829b9bc1)
 
