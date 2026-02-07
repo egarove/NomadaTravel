@@ -1,6 +1,6 @@
 # Agencia de Viajes Garofano
 
-> Pagina web de una agencia de viajes imaginario. El usuario identificado como administrador podrá realizar CRUD sobre los viajes.
+> Pagina web de una agencia de viajes imaginaria. El usuario identificado como administrador a través del formulario podrá realizar CRUD sobre los viajes.
 
 ---
 
