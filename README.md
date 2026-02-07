@@ -6,9 +6,9 @@
 
 ## Tecnologías Usadas
 
-- **Backend:** <PHP>
-- **Frontend:** <HTML5, CSS>
-- **Base de datos:** <MySql>
+- **Backend:** PHP
+- **Frontend:** HTML5, CSS
+- **Base de datos:** MySQL
 
 ---
 
